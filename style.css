@@ -1257,3 +1257,48 @@ section {
     background: var(--main-color) !important;
     color: var(--bg-color) !important;
 }
+/* =========================================
+   FORCE MOBILE OVERRIDE (CONTACT & FOOTER)
+   ========================================= */
+@media screen and (max-width: 768px) {
+    
+    /* Force the contact container to stack */
+    section.contact .contact-container {
+        display: flex !important;
+        flex-direction: column !important;
+        gap: 3rem !important;
+    }
+
+    /* Force social icons to wrap nicely so they don't overflow */
+    section.contact .social-media-contact {
+        display: flex !important;
+        flex-wrap: wrap !important;
+        justify-content: center !important;
+        gap: 1.5rem !important;
+    }
+
+    /* Force input boxes to stack vertically */
+    section.contact .contact-form .input-box {
+        display: flex !important;
+        flex-direction: column !important;
+        width: 100% !important;
+    }
+
+    /* Force inputs and textarea to take 100% width of the phone screen */
+    section.contact .contact-form .input-box input,
+    section.contact .contact-form textarea {
+        width: 100% !important;
+        margin-bottom: 1.5rem !important;
+        box-sizing: border-box !important;
+    }
+
+    /* Force footer text and scroll button to center and stack */
+    footer.footer {
+        display: flex !important;
+        flex-direction: column-reverse !important;
+        align-items: center !important;
+        text-align: center !important;
+        gap: 2rem !important;
+        padding: 2rem 5% !important;
+    }
+}
