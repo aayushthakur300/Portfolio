@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aayush Thakur | Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="danger-grid"></div>
+
+    <header class="header">
+
+        <nav class="navbar navbar-bg">
+            <a href="#home" class="active">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#experience">Experience</a>
+            <a href="#education">Education</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <div class="theme-toggle" id="theme-button">
+            <i class="fas fa-moon"></i>
+        </div>
+
+        <div class="menu-icon"><i class="fas fa-bars"></i></div>
+    </header>
+
+    <section class="home" id="home"
+        style="display: flex; flex-direction: row; align-items: center; justify-content: space-between; gap: 5rem;">
+        <div class="home-content" style="text-align: left; flex: 1;">
+
+            <h3 style="margin-bottom: 1rem;">Hello, It's Me</h3>
+            <h1 class="hero-title gigantic">Aayush Thakur</h1>
+            <h3 style="font-size: 3.2rem; margin-top: 1rem;">And I'm <span class="danger-text">an AI Integration
+                    Engineer</span></h3>
+
+            <p style="margin: 2rem 0 4rem; max-width: 600px;">I build robust, scalable, and visually stunning web
+                applications. Passionate about writing clean code and creating intuitive user experiences.</p>
+
+            <div class="cta-buttons"
+                style="display: flex; gap: 2rem; justify-content: flex-start; margin-bottom: 3rem;">
+                <a href="#projects" class="btn btn-danger-glow">View Work</a>
+                <a href="#resume" class="btn btn-secondary">Download Resume <i class="fas fa-arrow-down"
+                        style="margin-left: 5px;"></i></a>
+            </div>
+
+
+        </div>
+
+        <div class="home-img" style="flex: 1; display: flex; justify-content: center;">
+            <div class="glowing-circle">
+                <img src="pic.jpeg" alt="Aayush Thakur">
+            </div>
+        </div>
+    </section>
+
+    <section class="about" id="about">
+        <h2 class="heading">About <span>Me</span></h2>
+        <div class="about-content">
+            <div class="about-text">
+                <h3>Introduction</h3>
+                <p>I am a versatile full-stack developer who loves building robust applications and tackling complex
+                    logic across the entire technology stack. I thrive on taking ideas from the initial database design
+                    and frontend interfaces all the way to a fully deployed, production-ready reality.</p>
+
+                <h3>Background</h3>
+                <p>My technical journey is deeply rooted in end-to-end development, encompassing dynamic frontends,
+                    scalable backends, and efficient database architectures. I spend my time engineering adaptable
+                    systems that can serve any sector—from developing interactive user experiences and AI-integrated
+                    tools to managing the complete deployment lifecycle on modern cloud platforms.</p>
+
+                <h3>Career Focus</h3>
+                <p>My goal is to continuously refine how software is built and shipped across diverse industries. I am
+                    focused on engineering efficient, automated systems that solve real-world problems, ensuring that
+                    everything I build delivers a seamless frontend experience, powered by a highly reliable backend and
+                    secure data architecture.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="skills" id="skills">
+        <h2 class="heading">My <span>Skills</span></h2>
+
+        <div class="skills-wrapper">
+
+            <div class="skill-card">
+                <h3><i class="fas fa-code"></i> Programming Languages</h3>
+                <div class="skill-tags">
+                    <span>C/C++ (DSA)</span>
+                    <span>JavaScript</span>
+                    <span>Python</span>
+                    <span>Java</span>
+                </div>
+            </div>
+
+            <div class="skill-card">
+                <h3><i class="fas fa-brain"></i> Computer Science</h3>
+                <div class="skill-tags">
+                    <span>Data Structures</span>
+                    <span>Algorithms</span>
+                    <span>OOP</span>
+                    <span>Operating Systems</span>
+                    <span>DBMS</span>
+                    <span>AI</span>
+                    <span>Machine Learning</span>
+                </div>
+            </div>
+
+            <div class="skill-card">
+                <h3><i class="fas fa-laptop-code"></i> Frontend</h3>
+                <div class="skill-tags">
+                    <span>ReactJS</span>
+                    <span>Next.js</span>
+                    <span>Redux</span>
+                    <span>HTML</span>
+                    <span>CSS</span>
+                    <span>Bootstrap</span>
+                    <span>Tailwind CSS</span>
+                </div>
+            </div>
+
+            <div class="skill-card">
+                <h3><i class="fas fa-server"></i> Backend</h3>
+                <div class="skill-tags">
+                    <span>Node.js</span>
+                    <span>Express.js</span>
+                    <span>FastAPI</span>
+                    <span>REST API</span>
+                    <span>Socket.io</span>
+                    <span>Postman</span>
+                </div>
+            </div>
+
+            <div class="skill-card">
+                <h3><i class="fas fa-database"></i> Database</h3>
+                <div class="skill-tags">
+                    <span>MongoDB</span>
+                    <span>SQL</span>
+                    <span>Redis</span>
+                </div>
+            </div>
+
+            <div class="skill-card">
+                <h3><i class="fas fa-cogs"></i> DevOps</h3>
+                <div class="skill-tags">
+                    <span>Git</span>
+                    <span>GitHub</span>
+                </div>
+            </div>
+
+            <div class="skill-card">
+                <h3><i class="fas fa-vial"></i> QA & Testing</h3>
+                <div class="skill-tags">
+                    <span>Jest</span>
+                    <span>Selenium</span>
+                    <span>Test Case Design</span>
+                    <span>Assertions & Mocking</span>
+                </div>
+            </div>
+
+        </div>
+    </section>
+    <section class="projects" id="projects">
+        <h2 class="heading">Latest <span>Projects</span></h2>
+
+        <div class="project-container">
+            <div class="project-card feature-card">
+                <div class="project-icon"></div>
+                <h3>Mockshield</h3>
+                <p>MockShield AI is a resilient, distributed assessment platform that conducts structured mock
+                    interviews and resume forensics through domain-specific simulation logic. It ensures
+                    production-level reliability by integrating multi-tier LLM routing with deterministic JSON
+                    enforcement and automated failover, all backed by a MongoDB storage architecture.</p>
+                <div class="tech-stack">
+                    <span>FastAPI (Python)</span> <span>Uvicorn</span><span>Pydantic</span>
+                    <span>Python-Dotenv</span><span>Regex (Regular Expressions)</span><span>Google Generative AI (Gemini
+                        SDK)</span><span>AST (Abstract Syntax Tree)</span><span>MongoDB Atlas
+                        (Cloud)</span><span>React.js (Vite)</span><span>Tailwind CSS</span><span>Vanilla
+                        JavaScript</span>
+                </div>
+                <div class="project-links">
+                    <a href="https://github.com/aayushthakur300/Mockshield-master" class="btn-small" target="_blank">
+                        <i class="fab fa-github"></i> Code
+                    </a>
+                    <button class="btn-small btn-outline" onclick="openMockshieldModal()">
+                        <i class="fas fa-rocket"></i> Launch System
+                    </button>
+                </div>
+
+                <div id="mockshield-modal" class="modal">
+                    <div class="modal-content feature-card">
+                        <span class="close-modal" onclick="closeMockshieldModal()">×</span>
+                        <h3 class="danger-text">System Deployment Hub</h3>
+                        <p>Mockshield requires all three services to be active for full forensics logic.</p>
+
+                        <div class="deployment-links">
+                            <a href="https://mockshield-20.vercel.app" target="_blank" class="btn-danger-glow"
+                                style="text-transform: uppercase;">1. OPEN FRONTEND UI</a>
+                            <a href="https://mockshield-master-node.onrender.com" target="_blank"
+                                class="btn-secondary">2 Wake Master Node</a>
+                            <a href="https://mockshield-ai-engine.onrender.com" target="_blank" class="btn-secondary">3.
+                                Initialize AI Engine</a>
+                        </div>
+                        <p style="font-size: 1.2rem; margin-top: 1.5rem; opacity: 0.7;">
+                            Note: Backend services on Render may take more than 50s to "spin up" if inactive.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-card feature-card">
+                <div class="project-icon"></i></div>
+                <h3>Codestatic</h3>
+                <p>CodeStatic is a /CD quality gates and integrated platform acts as a high-octane Static Code Analysis
+                    Engine that pinpoints syntax, logic, and edge-case errors with line-level precision and automatic
+                    language detection. It features Automated Code Fixing to generate standardized, interview-ready
+                    solutions while offering deep Quality and Integrity Checks, including a 0–100 quality score and
+                    $O(n)$ complexity analysis. A Context-Aware AI Assistant functions as a persistent mentor, backed by
+                    SQLite storage for seamless session management and project tracking. Finally, the system produces
+                    Professional PDF Evaluation Reports with a single click, summarizing original code, fixes, and
+                    critical error logs into a shareable document.</p>
+                <div class="tech-stack">
+                    <span>Python(Fastapi)</span> <span>Docker</span> <span>MongoDB Atlas</span><span>Vanilla JS +
+                        CSS</span><span>Google Gemini API SDK</span>
+                </div>
+                <div class="project-links">
+                    <a href="https://github.com/aayushthakur300/codeStaticv2" class="btn-small" target="_blank"><i
+                            class="fab fa-github"></i> Code</a>
+                    <a href="https://codestatic-2-0.onrender.com" class="btn-small btn-outline" target="_blank"><i
+                            class="fas fa-external-link-alt"></i> Live</a>
+                </div>
+            </div>
+
+            <div class="project-card feature-card">
+                <div class="project-icon"></i></div>
+                <h3>AEGIS</h3>
+                <p>AEGIS is a forensic-grade software analysis system designed to detect and explain runtime failures
+                    that compile successfully but fail in production. Unlike traditional linters or static analyzers
+                    that focus on syntax and formatting, AEGIS targets silent, high-impact defects such as memory leaks,
+                    deadlocks, race conditions, resource exhaustion, timezone/DST bugs, and delayed security failures.
+
+                    It combines signature-based engine with AI-assisted reasoning to deliver fast detection, deep
+                    contextual explanation, and actionable remediation guidance.</p>
+                <div class="tech-stack">
+                    <span>React.js</span> <span>CSS Grid / Flexbox</span> <span>Recharts</span><span>jsPDF
+                    </span><span>Socket.io</span><span>Node.js</span><span>Express</span><span>Google Gemini
+                        API</span><span>Custom rule-based detection engine</span>
+                </div>
+                <div class="project-links">
+                    <a href="https://github.com/aayushthakur300/AEGIS" class="btn-small" target="_blank"><i
+                            class="fab fa-github"></i> Code</a>
+                    <a href="https://ae-gis.onrender.com" class="btn-small btn-outline" target="_blank"><i
+                            class="fas fa-external-link-alt"></i> Live</a>
+                </div>
+            </div>
+
+            <div class="project-card feature-card">
+                <div class="project-icon"></i></div>
+                <h3>CyberSentinel</h3>
+                <p>CyberSentinel is an advanced, multi-modal security analysis platform engineered to detect zero-day
+                    threats, obfuscated payloads, and malicious artifacts across source code, binaries, network traffic,
+                    and media files.
+
+                    Unlike traditional antivirus solutions that rely primarily on file hashes and static signatures,
+                    CyberSentinel deconstructs program logic, decodes layered obfuscation, inspects executable
+                    internals, analyzes network traffic, and correlates behaviors with the MITRE ATT&CK framework to
+                    deliver explainable, enterprise-grade threat intelligence.</p>
+                <div class="tech-stack">
+                    <span>Python</span> <span>HTML</span> <span>JavaScript</span><span>YARA</span><span>CSS</span>
+                </div>
+                <div class="project-links">
+                    <a href="https://github.com/aayushthakur300/CyberSentinel" class="btn-small" target="_blank"><i
+                            class="fab fa-github"></i> Code</a>
+                    <a href="https://cyber-sentinel-4haf.onrender.com" class="btn-small btn-outline" target="_blank"><i
+                            class="fas fa-external-link-alt"></i> Live</a>
+                </div>
+            </div>
+
+            <div class="project-card feature-card">
+                <div class="project-icon"></i></div>
+                <h3>CodePercept</h3>
+                <p>CodePercept is an intelligent code analysis system that automatically detects the programming
+                    language of pasted code and alerts users if it doesn’t match the selected one. It provides
+                    structured, line-by-line explanations in a clear format while precisely identifying syntax, logical,
+                    and semantic errors with exact line references. The system includes a full auto-fix engine that
+                    generates clean, production-ready code while preserving the original intent. It supports 20+
+                    languages including C, C++, Java, Python, JavaScript, Go, Rust, and more. Built on a FastAPI-powered
+                    backend, it ensures high performance, scalability, and secure, isolated analysis without executing
+                    user code.</p>
+                <div class="tech-stack">
+                    <span>HTML5</span> <span>CSS3</span> <span>Vanilla
+                        JavaScript</span><span>Python</span><span>FastAPI</span><span>Pydantic</span><span>SQLite</span><span>Google
+                        Gemini API</span>
+                </div>
+                <div class="project-links">
+                    <a href="https://github.com/aayushthakur300/CodePercept" class="btn-small" target="_blank"><i
+                            class="fab fa-github"></i> Code</a>
+                    <a href="https://code-percept.onrender.com" class="btn-small btn-outline" target="_blank"><i
+                            class="fas fa-external-link-alt"></i> Live</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="experience" id="experience">
+        <h2 class="heading">Work <span>Experience</span></h2>
+
+        <!-- <div class="timeline">
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <h3>Frontend Web Developer</h3>
+                    <h4>Tech Solutions Agency</h4>
+                    <span class="duration">Jan 2022 - Present</span>
+                    <ul>
+                        <li>Developed responsive UI components resulting in a 30% increase in mobile user retention.</li>
+                        <li>Collaborated with UX designers to implement accessible, pixel-perfect web designs.</li>
+                        <li>Optimized web assets to achieve a 95+ score on Google Lighthouse.</li>
+                    </ul>
+                </div>
+            </div> -->
+        <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+                <h3>Web Development Trainee</h3>
+                <h4>Internshala Trainings (Skill India)</h4>
+                <span class="duration">Completed Jul 2024</span>
+                <ul>
+                    <li>Successfully completed a comprehensive Web Development course.</li>
+                    <li>Evaluated on rigorous assessment parameters to demonstrate competency in web development
+                        fundamentals.</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+                <h3>Internship & Job Preparation Trainee</h3>
+                <h4>Internshala Trainings</h4>
+                <span class="duration">Jun 2024 - Jul 2024</span>
+                <ul>
+                    <li>Completed a 4-week online training program focused on professional development and career
+                        readiness.</li>
+                    <li>Progressed through specialized modules including "Building up your Gears" and "Going at the
+                        Front".</li>
+                    <li>Successfully delivered "The Final Project" module to consolidate practical skills.</li>
+                </ul>
+            </div>
+        </div>
+
+    </section>
+
+    <section class="education" id="education">
+        <h2 class="heading">My <span>Education</span></h2>
+
+        <div class="education-container">
+            <div class="edu-card feature-card">
+                <h3>Secondary Education Examination</h3>
+                <h4>NEB Board</h4>
+                <span class="year">2075 B.S</span>
+                <p>Graduated with subjects containing Math,Science,Nepali,Social Science , English, Computer Science , Health and Population with GPA of 3.35 out of 4.</p>
+            </div>
+            <div class="edu-card feature-card">
+                <h3>+ 2 (Science)</h3>
+                <h4>NEB Board</h4>
+                <span class="year">2021</span>
+                <p>Graduated with subjects containing Physics,Math,Chemistry,Nepali and Computer Science with GPA of 3.85 out of 4.</p>
+            </div>
+        <div class="edu-card feature-card">
+                <h3>B.Tech (C.S.E)</h3>
+                <h4>Punjabi University, Patiala</h4>
+                <span class="year">2023-2027</span>
+                <p>Currently, in study phase maintaining an overall CGPA of 8.1975</p>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="contact" id="contact">
+        <h2 class="heading">Contact <span>Me</span></h2>
+
+        <div class="contact-container">
+            <div class="contact-info">
+                <h3>Let's Work Together</h3>
+                <p>I'm currently available for freelance work and full-time opportunities. Drop me a line if you have a
+                    project in mind!</p>
+               
+                <div class="social-media-contact">
+                     <a href="mailto:aayushthakur300@gmail.com" target="_blank"><i class="fas fa-envelope"></i></a>
+                    <a href="tel:+919234384530" target="_blank"><i class="fas fa-phone"></i></a>
+                    <a href="https://github.com/aayushthakur300" target="_blank"><i class="fab fa-github"></i></a>
+                    <a href="https://www.linkedin.com/in/aayush-thakur-17a595396?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank"><i class="fab fa-linkedin"></i></a>
+                    <a href="https://www.facebook.com/aayush.sharma.426433" target="_blank"><i class="fab fa-facebook"></i></a>
+                    <a href="https://wa.me/913234384530" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                    <a href="https://www.instagram.com/aayush_ius" target="_blank"><i class="fab fa-instagram"></i></a>
+                </div>
+                <div style="margin-top: 3rem;">
+                    <iframe src="https://www.google.com/maps?q=Birgunj,Nepal&output=embed" width="100%" height="300"
+                        style="border:0; border-radius: 1rem;">
+                    </iframe>
+                </div>
+            </div>
+
+            <form action="https://api.web3forms.com/submit" method="POST" class="contact-form">
+                
+                <input type="hidden" name="access_key" value="YOUR_KEY_PASTE_HERE">
+                
+                <div class="input-box">
+                    <input type="text" name="name" placeholder="Enter Your Name" required>
+                    <input type="email" name="email" placeholder="Enter Your Email" required>
+                </div>
+                <div class="input-box">
+                    <input type="text" name="subject" placeholder="Enter Your Subject" required>
+                </div>
+                <textarea name="message" cols="30" rows="10" placeholder="Enter Your Message" required></textarea>
+                
+                <button type="submit" class="btn btn-danger-glow" style="width: 100%;">Submit</button>
+            </form>>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-text">
+            <p>© 2026 by Aayush Thakur | All Rights Reserved.</p>
+        </div>
+        <div class="footer-iconTop">
+            <a href="#home"><i class="fas fa-arrow-up"></i></a>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
